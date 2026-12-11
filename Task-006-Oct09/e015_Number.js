@@ -39,6 +39,10 @@ console.log("Float -0.5:", float2);
 console.log("Float .5:", float3);
 console.log("Float 5.:", float4);
 
+console.log("typeof float1:", typeof float1);
+console.log("typeof float2:", typeof float2);
+console.log("typeof float3:", typeof float3);
+console.log("typeof float4:", typeof float4);
 
 
 // Exponential notation
